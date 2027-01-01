@@ -40,11 +40,11 @@ A subscription manager with a Next.js dashboard for spending and renewal dates. 
 
 ## Engineering telemetry
 
-![GitHub snapshot on 2026-12-31. 20 public repositories, 18 non-fork repositories, and 36 contributions in the displayed calendar.](assets/telemetry.svg)
+![GitHub snapshot on 2027-01-01. 20 public repositories, 18 non-fork repositories, and 36 contributions in the displayed calendar.](assets/telemetry.svg)
 
 **20 public repositories** · **18 non-fork repositories** · **36 contributions**
 
-GitHub snapshot captured 2026-12-31. The contribution calendar spans 2025-12-28 through 2026-12-31.
+GitHub snapshot captured 2027-01-01. The contribution calendar spans 2025-12-28 through 2027-01-01.
 
 ![Contribution heatmap with a single animated snake traversal. The static heatmap remains visible with reduced motion.](assets/snake.svg)
 
